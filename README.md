@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/img/logo.png" alt="Logo de StereoSync 2015 (Solfy)" width="160">
+
 <img src="docs/img/banner.png" alt="StereoSync 2015" width="100%">
 
 # 🦊 StereoSync 2015
